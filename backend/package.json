@@ -1,0 +1,28 @@
+{
+    "name": "backend",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "nodemon server.js",
+        "start": "node server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@aws-sdk/client-s3": "^3.999.0",
+        "@aws-sdk/lib-storage": "^3.999.0",
+        "adm-zip": "^0.5.16",
+        "archiver": "^7.0.1",
+        "cors": "^2.8.6",
+        "crypto-js": "^4.2.0",
+        "dotenv": "^17.3.1",
+        "express": "^5.2.1",
+        "multer": "^2.0.2"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
